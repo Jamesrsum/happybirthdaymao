@@ -372,9 +372,10 @@ const MESSAGE_2 =
   "And if it was, then I must be the luckiest person alive.\n" +
   "I didn’t just win one lottery—I’ve won it a hundred times over.\n" +
   "\n" +
-  "You’ve made me the richest man in the world.";
+  "You’ve made me the richest man in the world."
 
 const MESSAGE_3 =
+    "\n"+
     "\n"+
     "\n"+
     "\n"+
@@ -1123,7 +1124,7 @@ class MonteCarloApp {
 
       fill(0, 0, 0, 200);
       textAlign(LEFT, TOP);
-      textSize(22);
+      textSize(35);
       textLeading(32);
 
       text(MESSAGE_2, cardX + 22, cardY + 18, cardW - 44, cardH - 36);
@@ -1160,7 +1161,7 @@ class BayesApp {
     this.accepted = 0;
     this.total = 0;
 
-    this.perFrameAfter = 140;
+    this.perFrameAfter = 80;
     this.maxAccepted = 14000;
   }
 
